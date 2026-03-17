@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Séréné Wellness — Relax. Rejuvenate. Renew.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span>Séréné</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#booking" class="nav-cta">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-icon sun">☀</span>
+          <span class="theme-icon moon">☽</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <!-- Parallax botanical illustration layer -->
+      <div class="hero-botanicals" id="heroBotanicals">
+        <svg class="botanical left" viewBox="0 0 200 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 500 C100 400 20 350 40 250 C60 150 100 100 100 0" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.35"/>
+          <ellipse cx="60" cy="200" rx="40" ry="20" transform="rotate(-30 60 200)" fill="currentColor" opacity="0.12"/>
+          <ellipse cx="80" cy="280" rx="50" ry="22" transform="rotate(20 80 280)" fill="currentColor" opacity="0.12"/>
+          <ellipse cx="55" cy="160" rx="35" ry="18" transform="rotate(-45 55 160)" fill="currentColor" opacity="0.10"/>
+          <ellipse cx="120" cy="340" rx="42" ry="19" transform="rotate(35 120 340)" fill="currentColor" opacity="0.10"/>
+        </svg>
+        <svg class="botanical right" viewBox="0 0 200 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 500 C100 400 180 350 160 250 C140 150 100 100 100 0" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.35"/>
+          <ellipse cx="140" cy="200" rx="40" ry="20" transform="rotate(30 140 200)" fill="currentColor" opacity="0.12"/>
+          <ellipse cx="120" cy="280" rx="50" ry="22" transform="rotate(-20 120 280)" fill="currentColor" opacity="0.12"/>
+          <ellipse cx="145" cy="160" rx="35" ry="18" transform="rotate(45 145 160)" fill="currentColor" opacity="0.10"/>
+          <ellipse cx="80" cy="340" rx="42" ry="19" transform="rotate(-35 80 340)" fill="currentColor" opacity="0.10"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">Holistic Wellness Studio</p>
+      <h1 class="hero-title">
+        <span>Relax.</span>
+        <em>Rejuvenate.</em>
+        <span>Renew.</span>
+      </h1>
+      <p class="hero-subtitle">A sanctuary where ancient healing meets modern luxury. Discover treatments designed to restore your body, calm your mind, and uplift your spirit.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Book an Appointment</a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll to discover</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <!-- Floating badges -->
+    <div class="hero-badge badge-left reveal-delay-1">
+      <span class="badge-number">12+</span>
+      <span class="badge-label">Years of Healing</span>
+    </div>
+    <div class="hero-badge badge-right reveal-delay-2">
+      <span class="badge-number">3,200+</span>
+      <span class="badge-label">Happy Clients</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SERVICES SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our Healing <em>Modalities</em></h2>
+        <p class="section-subtitle">Each service is thoughtfully crafted to address your unique wellness journey — from head to toe, inside and out.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M20 38 C20 30 25 22 30 18 C35 22 40 30 40 38" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="30" cy="16" r="3" fill="currentColor" opacity="0.6"/><path d="M24 32 Q30 28 36 32" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+            </div>
+            <h3 class="service-title">Massage Therapy</h3>
+            <p class="service-desc">Release deep tension and restore muscular harmony with our signature Swedish, deep tissue, and hot stone massage rituals.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M18 34 C22 34 22 28 26 28 C30 28 30 34 34 34 C38 34 38 28 42 28" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="30" cy="20" r="4" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3 class="service-title">Yoga & Movement</h3>
+            <p class="service-desc">Flow, breathe, and realign through mindful yoga sessions tailored for all levels — from gentle restorative to dynamic vinyasa.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M20 40 C20 30 26 24 30 22 C34 24 40 30 40 40" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M26 34 C26 30 28 28 30 27 C32 28 34 30 34 34" fill="currentColor" opacity="0.2"/></svg>
+            </div>
+            <h3 class="service-title">Skin & Facial Care</h3>
+            <p class="service-desc">Reveal radiant, luminous skin with our botanical facials, gua sha rituals, and custom dermaplaning treatments.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M22 30 A8 8 0 0 1 38 30 A8 8 0 0 1 22 30Z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M30 18 L30 22 M30 38 L30 42 M18 30 L22 30 M38 30 L42 30" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3 class="service-title">Mental Wellness</h3>
+            <p class="service-desc">Guided meditation, breathwork, and mindfulness coaching to quiet mental noise and cultivate inner peace.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M20 36 L24 28 L28 34 L32 24 L36 32 L40 28" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </div>
+            <h3 class="service-title">Aromatherapy</h3>
+            <p class="service-desc">Harness the healing power of pure essential oils through inhalation, topical rituals, and immersive aromatic baths.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card reveal">
+          <div class="service-card-inner">
+            <div class="service-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1"/><path d="M30 18 C22 22 18 28 20 35 C22 40 30 42 30 42 C30 42 38 40 40 35 C42 28 38 22 30 18Z" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="30" cy="30" r="4" fill="currentColor" opacity="0.25"/></svg>
+            </div>
+            <h3 class="service-title">Body Detox Wraps</h3>
+            <p class="service-desc">Purify and nourish with our detoxifying seaweed, clay, and herbal body wrap treatments for deep cellular renewal.</p>
+            <a href="#booking" class="service-link">Reserve →</a>
+          </div>
+          <div class="service-card-bg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FEATURED TREATMENTS
+  ═══════════════════════════════════════════════ -->
+  <section class="treatments" id="treatments">
+    <div class="treatments-bg-text">WELLNESS</div>
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Signature Experiences</p>
+        <h2 class="section-title">Premium <em>Programmes</em></h2>
+        <p class="section-subtitle">Immerse yourself in our most sought-after rituals — curated journeys that go beyond a single session.</p>
+      </div>
+
+      <div class="treatments-grid">
+        <div class="treatment-card reveal">
+          <div class="treatment-badge">Best Seller</div>
+          <div class="treatment-icon">◈</div>
+          <h3>The Golden Hour</h3>
+          <p>A full-body ritual combining hot stone massage, gold-infused facial, and sound bath meditation.</p>
+          <div class="treatment-meta">
+            <span class="treatment-duration">⏱ 120 min</span>
+            <span class="treatment-price">₱ 6,800</span>
+          </div>
+          <a href="#booking" class="btn btn-outline">Book This</a>
+        </div>
+
+        <div class="treatment-card treatment-card--featured reveal">
+          <div class="treatment-badge">Most Popular</div>
+          <div class="treatment-icon">✦</div>
+          <h3>Serenity Full Day</h3>
+          <p>Our flagship all-day wellness programme: morning yoga, lunch, deep tissue massage, facial, and sunset meditation.</p>
+          <div class="treatment-meta">
+            <span class="treatment-duration">⏱ Full Day</span>
+            <span class="treatment-price">₱ 14,500</span>
+          </div>
+          <a href="#booking" class="btn btn-primary">Book This</a>
+        </div>
+
+        <div class="treatment-card reveal">
+          <div class="treatment-badge">New</div>
+          <div class="treatment-icon">◇</div>
+          <h3>Inner Forest Detox</h3>
+          <p>A forest-inspired detox programme with herbal body wrap, lymphatic drainage, and botanical steam ritual.</p>
+          <div class="treatment-meta">
+            <span class="treatment-duration">⏱ 90 min</span>
+            <span class="treatment-price">₱ 5,200</span>
+          </div>
+          <a href="#booking" class="btn btn-outline">Book This</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container about-container">
+      <div class="about-visual reveal">
+        <div class="about-img-frame">
+          <div class="about-img-placeholder">
+            <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Stylized lotus/woman silhouette -->
+              <circle cx="150" cy="110" r="45" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+              <path d="M105 155 C105 155 90 200 90 250 C90 300 120 340 150 360 C180 340 210 300 210 250 C210 200 195 155 195 155" stroke="currentColor" stroke-width="1.2" fill="none" opacity="0.4"/>
+              <path d="M90 220 C70 210 50 215 40 230 C55 225 75 230 90 240" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+              <path d="M210 220 C230 210 250 215 260 230 C245 225 225 230 210 240" stroke="currentColor" stroke-width="1" fill="none" opacity="0.3"/>
+              <!-- Lotus petals beneath -->
+              <path d="M150 370 C130 350 110 330 120 310 C135 320 150 340 150 370Z" fill="currentColor" opacity="0.15"/>
+              <path d="M150 370 C170 350 190 330 180 310 C165 320 150 340 150 370Z" fill="currentColor" opacity="0.15"/>
+              <path d="M150 370 C120 360 100 340 110 320 C125 330 140 350 150 370Z" fill="currentColor" opacity="0.10"/>
+              <path d="M150 370 C180 360 200 340 190 320 C175 330 160 350 150 370Z" fill="currentColor" opacity="0.10"/>
+              <circle cx="150" cy="110" r="8" fill="currentColor" opacity="0.25"/>
+              <!-- decorative rings -->
+              <circle cx="150" cy="200" r="70" stroke="currentColor" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 8"/>
+              <circle cx="150" cy="200" r="110" stroke="currentColor" stroke-width="0.5" opacity="0.10" stroke-dasharray="2 10"/>
+            </svg>
+          </div>
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-stat-pill">
+          <span>✦</span>
+          <div>
+            <strong>Certified</strong>
+            <small>International Wellness Standards</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Born from a <em>Deep Belief</em> in Healing</h2>
+        <p>Séréné was founded in 2012 by a collective of holistic practitioners who believed that true wellness is not a luxury — it is a birthright. Set in the heart of the city yet worlds away from its noise, our studio is a sanctuary built on intentionality.</p>
+        <p>We draw from ancient healing traditions — Ayurveda, Traditional Chinese Medicine, and indigenous botanical knowledge — and weave them with evidence-based modern therapies to create experiences that truly transform.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">◈</span>
+            <div>
+              <strong>Holistic</strong>
+              <small>Body, mind & spirit</small>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">◇</span>
+            <div>
+              <strong>Intentional</strong>
+              <small>Every detail considered</small>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">✦</span>
+            <div>
+              <strong>Ethical</strong>
+              <small>Sustainable & cruelty-free</small>
+            </div>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn-primary">Begin Your Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       BENEFITS SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="benefits">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Why Wellness Matters</p>
+        <h2 class="section-title">The Gifts of <em>Self-Care</em></h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8 C16 12 10 20 10 28 C10 36 16 42 24 42 C32 42 38 36 38 28 C38 20 32 12 24 8Z" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M24 18 L24 30 M18 24 L30 24" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h4>Stress Relief</h4>
+          <p>Lower cortisol levels and rediscover calm through evidence-backed somatic therapies.</p>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 24 C12 18 16 14 20 16 C22 12 26 12 28 16 C32 14 36 18 36 24 C36 32 24 40 24 40 C24 40 12 32 12 24Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <h4>Better Sleep</h4>
+          <p>Regulate your nervous system and enjoy deeper, more restorative sleep cycles.</p>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="1.5"/><path d="M18 24 C18 20 21 17 24 17 C27 17 30 20 30 24 C30 28 27 31 24 31" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="24" cy="24" r="3" fill="currentColor" opacity="0.4"/></svg>
+          </div>
+          <h4>Deep Detox</h4>
+          <p>Flush toxins, improve lymphatic flow, and revitalize your body at a cellular level.</p>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M14 36 L14 24 C14 18 18 14 24 14 C30 14 34 18 34 24 L34 36" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10 36 L38 36" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h4>Radiant Skin</h4>
+          <p>Stimulate collagen, improve circulation, and reveal your skin's natural luminosity.</p>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 10 L26 18 L34 18 L28 24 L30 32 L24 28 L18 32 L20 24 L14 18 L22 18Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <h4>Mental Clarity</h4>
+          <p>Sharpen focus, reduce anxiety, and cultivate a grounded, present-moment awareness.</p>
+        </div>
+        <div class="benefit-item reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M16 28 C16 22 20 17 24 17 C28 17 32 22 32 28" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 36 C12 30 17 26 24 26 C31 26 36 30 36 36" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="24" cy="14" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h4>Community & Support</h4>
+          <p>Join a warm community of wellness seekers guided by certified, compassionate practitioners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Client Stories</p>
+        <h2 class="section-title">Words from Our <em>Community</em></h2>
+      </div>
+
+      <div class="testimonials-slider reveal">
+        <div class="slider-track" id="sliderTrack">
+          <div class="testimonial-slide active">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">Séréné completely transformed my relationship with my body. The Golden Hour treatment left me feeling like a new person — I sleep better, feel lighter, and carry so much less tension. I come every month now.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AM</div>
+              <div>
+                <strong>Alexandra Medina</strong>
+                <small>Marketing Director, Manila</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">The mindfulness coaching changed my life. I came in overwhelmed and burnt out — I left with tools I still use every single day. The space itself is so serene and beautifully designed. Highly recommend.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JT</div>
+              <div>
+                <strong>James Tañada</strong>
+                <small>Entrepreneur, Bonifacio Global City</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">The Serenity Full Day programme was the best investment I've made in myself. Every practitioner here is incredibly skilled and genuinely caring. I felt completely safe and looked after the entire time.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SC</div>
+              <div>
+                <strong>Sofia Cruz</strong>
+                <small>Architect, Makati</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">My skin has never looked better since I started the botanical facial series. The therapists truly listen and tailor everything to you. Séréné is not just a spa — it's a lifestyle upgrade.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RL</div>
+              <div>
+                <strong>Reina Lim</strong>
+                <small>Wellness Coach, Quezon City</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       GALLERY
+  ═══════════════════════════════════════════════ -->
+  <section class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Our Space</p>
+        <h2 class="section-title">A Glimpse into <em>Séréné</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" style="--delay:0s">
+          <div class="gallery-placeholder gp-1">
+            <svg viewBox="0 0 300 220" fill="none"><rect width="300" height="220" fill="currentColor" opacity="0.05"/><circle cx="150" cy="110" r="60" stroke="currentColor" stroke-width="0.8" opacity="0.3"/><circle cx="150" cy="110" r="40" stroke="currentColor" stroke-width="0.8" opacity="0.2"/><path d="M110 110 Q150 80 190 110 Q150 140 110 110Z" fill="currentColor" opacity="0.15"/><text x="150" y="115" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.4" font-family="Jost">Treatment Room</text></svg>
+          </div>
+          <div class="gallery-overlay"><span>Treatment Room</span></div>
+        </div>
+        <div class="gallery-item reveal" style="--delay:0.1s">
+          <div class="gallery-placeholder gp-2">
+            <svg viewBox="0 0 300 220" fill="none"><rect width="300" height="220" fill="currentColor" opacity="0.05"/><path d="M80 160 L150 60 L220 160Z" stroke="currentColor" stroke-width="0.8" opacity="0.3" fill="none"/><circle cx="150" cy="120" r="30" fill="currentColor" opacity="0.1"/><text x="150" y="188" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.4" font-family="Jost">Yoga Studio</text></svg>
+          </div>
+          <div class="gallery-overlay"><span>Yoga Studio</span></div>
+        </div>
+        <div class="gallery-item gallery-item--tall reveal" style="--delay:0.2s">
+          <div class="gallery-placeholder gp-3">
+            <svg viewBox="0 0 300 460" fill="none"><rect width="300" height="460" fill="currentColor" opacity="0.05"/><path d="M150 80 C100 100 80 150 100 200 C120 250 150 260 150 380" stroke="currentColor" stroke-width="1" opacity="0.3"/><circle cx="150" cy="75" r="20" stroke="currentColor" stroke-width="0.8" opacity="0.3"/><text x="150" y="420" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.4" font-family="Jost">Botanical Garden</text></svg>
+          </div>
+          <div class="gallery-overlay"><span>Botanical Garden</span></div>
+        </div>
+        <div class="gallery-item reveal" style="--delay:0.3s">
+          <div class="gallery-placeholder gp-4">
+            <svg viewBox="0 0 300 220" fill="none"><rect width="300" height="220" fill="currentColor" opacity="0.05"/><rect x="80" y="70" width="140" height="90" rx="8" stroke="currentColor" stroke-width="0.8" opacity="0.3"/><circle cx="150" cy="115" r="25" fill="currentColor" opacity="0.1"/><text x="150" y="195" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.4" font-family="Jost">Meditation Room</text></svg>
+          </div>
+          <div class="gallery-overlay"><span>Meditation Room</span></div>
+        </div>
+        <div class="gallery-item reveal" style="--delay:0.4s">
+          <div class="gallery-placeholder gp-5">
+            <svg viewBox="0 0 300 220" fill="none"><rect width="300" height="220" fill="currentColor" opacity="0.05"/><path d="M60 140 Q150 60 240 140" stroke="currentColor" stroke-width="0.8" opacity="0.3"/><circle cx="150" cy="130" r="35" stroke="currentColor" stroke-width="0.8" opacity="0.2"/><text x="150" y="188" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.4" font-family="Jost">Relaxation Lounge</text></svg>
+          </div>
+          <div class="gallery-overlay"><span>Relaxation Lounge</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       BOOKING SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="booking" id="booking">
+    <div class="container booking-container">
+      <div class="booking-info reveal">
+        <p class="section-eyebrow">Reserve Your Time</p>
+        <h2 class="section-title">Book an <em>Appointment</em></h2>
+        <p>Your journey to wellness begins with a single step. Fill in the form and our team will confirm your appointment within 24 hours.</p>
+        <div class="booking-details">
+          <div class="booking-detail">
+            <span class="bd-icon">◈</span>
+            <div>
+              <strong>Hours</strong>
+              <small>Mon–Sat · 9:00am – 8:00pm</small>
+            </div>
+          </div>
+          <div class="booking-detail">
+            <span class="bd-icon">◇</span>
+            <div>
+              <strong>Arrival</strong>
+              <small>Please arrive 15 minutes early</small>
+            </div>
+          </div>
+          <div class="booking-detail">
+            <span class="bd-icon">✦</span>
+            <div>
+              <strong>Cancellation</strong>
+              <small>48-hour notice required</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-form-wrap reveal">
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookName">Full Name</label>
+              <input type="text" id="bookName" name="name" placeholder="Your full name" />
+              <span class="form-error" id="bookNameErr">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" name="email" placeholder="hello@email.com" />
+              <span class="form-error" id="bookEmailErr">Please enter a valid email.</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookService">Service</label>
+              <select id="bookService" name="service">
+                <option value="">Select a service…</option>
+                <option>Massage Therapy</option>
+                <option>Yoga &amp; Movement</option>
+                <option>Skin &amp; Facial Care</option>
+                <option>Mental Wellness</option>
+                <option>Aromatherapy</option>
+                <option>Body Detox Wrap</option>
+                <option>The Golden Hour (Premium)</option>
+                <option>Serenity Full Day (Premium)</option>
+                <option>Inner Forest Detox (Premium)</option>
+              </select>
+              <span class="form-error" id="bookServiceErr">Please select a service.</span>
+            </div>
+            <div class="form-group">
+              <label for="bookDate">Preferred Date</label>
+              <input type="date" id="bookDate" name="date" />
+              <span class="form-error" id="bookDateErr">Please select a date.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bookMessage">Message (optional)</label>
+            <textarea id="bookMessage" name="message" rows="4" placeholder="Any special requests, health conditions, or preferences…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Reserve My Appointment →</button>
+          <div class="form-success" id="formSuccess">
+            <span>✦</span> Thank you! We'll confirm your appointment within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container contact-container">
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Find Us</p>
+        <h2 class="section-title">Get in <em>Touch</em></h2>
+        <p>We'd love to hear from you. Reach out for enquiries, partnerships, or just to say hello.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span>✦</span>
+            <div>
+              <strong>Address</strong>
+              <small>23 Serene Lane, Salcedo Village<br/>Makati City, Metro Manila, PH 1227</small>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>✦</span>
+            <div>
+              <strong>Phone</strong>
+              <small>+63 (2) 8888 – SERENE</small>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>✦</span>
+            <div>
+              <strong>Email</strong>
+              <small>hello@serenewellness.ph</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-placeholder">
+          <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="currentColor" opacity="0.04" rx="12"/>
+            <!-- Grid lines representing streets -->
+            <line x1="0" y1="80" x2="400" y2="80" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+            <line x1="0" y1="140" x2="400" y2="140" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+            <line x1="100" y1="0" x2="100" y2="220" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+            <line x1="200" y1="0" x2="200" y2="220" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+            <line x1="300" y1="0" x2="300" y2="220" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+            <!-- Pin -->
+            <circle cx="200" cy="110" r="12" fill="currentColor" opacity="0.25"/>
+            <circle cx="200" cy="110" r="5" fill="currentColor" opacity="0.6"/>
+            <text x="200" y="145" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.5" font-family="Jost">Séréné Wellness · Makati City</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" name="name" placeholder="Full name" />
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" name="email" placeholder="hello@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="cSubject">Subject</label>
+            <input type="text" id="cSubject" name="subject" placeholder="How can we help?" />
+          </div>
+          <div class="form-group">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="5" placeholder="Write your message…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+          <div class="form-success" id="contactSuccess">
+            <span>✦</span> Your message has been sent. We'll respond soon!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo footer-logo">
+            <span class="logo-mark">✦</span>
+            <span>Séréné</span>
+          </div>
+          <p>A sanctuary for the body, mind, and spirit. Rooted in ancient wisdom. Elevated by modern care.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.24-5.25 1.24-5.25s-.32-.63-.32-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.58 2.25-.87 3.5-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.09-2.37 3.09-5.17 0-2.14-1.44-3.63-3.5-3.63-2.39 0-3.79 1.79-3.79 3.63 0 .72.28 1.49.62 1.91.07.08.08.15.06.23-.06.26-.21.83-.23.95-.04.15-.12.18-.28.11-1.04-.49-1.69-2.01-1.69-3.23 0-2.62 1.9-5.03 5.48-5.03 2.88 0 5.12 2.05 5.12 4.79 0 2.86-1.8 5.16-4.3 5.16-.84 0-1.63-.44-1.9-.95l-.52 1.93c-.19.72-.69 1.62-1.03 2.17.78.24 1.6.37 2.46.37 5.52 0 10-4.48 10-10S17.52 2 12 2Z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#treatments">Programmes</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#booking">Book Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Massage Therapy</a></li>
+            <li><a href="#services">Yoga &amp; Movement</a></li>
+            <li><a href="#services">Skin &amp; Facial Care</a></li>
+            <li><a href="#services">Mental Wellness</a></li>
+            <li><a href="#services">Aromatherapy</a></li>
+            <li><a href="#services">Body Detox Wraps</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Visit Us</h5>
+          <address>
+            23 Serene Lane, Salcedo Village<br/>
+            Makati City, Metro Manila<br/>
+            Philippines 1227<br/><br/>
+            <a href="tel:+6328888">+63 (2) 8888 – SERENE</a><br/>
+            <a href="mailto:hello@serenewellness.ph">hello@serenewellness.ph</a>
+          </address>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Séréné Wellness Studio. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
